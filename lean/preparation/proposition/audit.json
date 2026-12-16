@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "自然数零对应上层一块而下层纯一阶。",
+      "clause": "level",
+      "conclusion": "上层相对下一层多一个集合量词块。",
+      "definitions": "前缀中每一块都允许任意有限个集合变量。",
+      "dependencies": "递归语义按块数下降保证前缀求值终止。",
+      "hypotheses": "同层数决定起始存在的块数及指数塔高度。",
+      "nonvacuity": "单个存在集合即可构造首层的闭句。",
+      "quantifiers": "遍历自然数再加一恰好覆盖原文全部正层数。",
+      "scope_and_credit": "所引文献关于正层指数高度与题面对齐。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "高度零的函数值对正尺寸定义没有影响。",
+      "clause": "function",
+      "conclusion": "上层定义和下层排除都针对同一宽度函数。",
+      "definitions": "自然数到自然数的映射把高度送到宽度。",
+      "dependencies": "判定网格语言使用列数和函数值的相等。",
+      "hypotheses": "仅要求在所有严格正的高度取正值。",
+      "nonvacuity": "取常值一即可满足正值约束本身。",
+      "quantifiers": "每一层单独选择一个函数供所有后续条件共用。",
+      "scope_and_credit": "对应原讨论的固定高度决定唯一长度。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "常数为一时两界重合，给出精确指数塔。",
+      "clause": "growth",
+      "conclusion": "常数倍高度和向下取整的缩小高度夹住宽度。",
+      "definitions": "指数塔从恒等函数开始逐次以二为底取幂。",
+      "dependencies": "递推步为正整数乘以二的该整数次幂，夹于以原数和两倍原数为指数的两个幂之间。固定层数可逐次放大底层自变量的系数。",
+      "hypotheses": "仅在高度达到阈值时施加上下两侧的增长要求。",
+      "nonvacuity": "直接取相同层数的指数塔可满足增长部分。",
+      "quantifiers": "正比例常数与起始阈值均可依所选函数决定。",
+      "scope_and_credit": "作者稿定理四和五分别限制低层和给出高层精确宽度，修订的书面证明标注与之相符。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "高度一也须正确判定，即使未达到增长阈值。",
+      "clause": "size",
+      "conclusion": "高层句子为真当且仅当实际宽度等于函数值。",
+      "definitions": "字母数一使每个格点只能填唯一字母。",
+      "dependencies": "两方向有限指标给出真实矩形格点支撑。",
+      "hypotheses": "横向纵向仍有独立有向后继关系且不首尾相连。",
+      "nonvacuity": "任给正高度都存在函数规定的合法正宽度。",
+      "quantifiers": "对每个正高与正宽都要判断唯一无色图样。",
+      "scope_and_credit": "对应原讨论里整个矩形格式语言的定义。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "最低层的对照对象仍可作一阶格点量化。",
+      "clause": "lower",
+      "conclusion": "排除同一语言由低一个量词层级表达。",
+      "definitions": "下层与高层共用同一函数和同一单字母语义。",
+      "dependencies": "不可定义通过否定同一全域等价谓词表达。",
+      "hypotheses": "所有正尺寸都要纳入下层句子的等价性检查。",
+      "nonvacuity": "下层有一阶恒真句子，排除并非因语法为空。",
+      "quantifiers": "否定存在任意能定义同一语言的下层句子。",
+      "scope_and_credit": "原文要求两层都核对，不能单靠增长率断言分离。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "51470772133d3440548cc54f2d6ffcd9deefe4a594255891c13b4507f0ab2b3d",
+  "repository": "lean4human/L4H-20261216-154658-DE7D-TowerWidthsSeparateMonadicGridLevels",
+  "reviewer_operation": "site-review-9s6gdJprx-nDIAM-P67HDZt1jdZD7gKUm827XOeg0lU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "在单字母矩形上，正层数由自然数加一表示。函数对所有正高给出唯一正宽，增长界只要求从某个高度开始，定义语言的等价却要求所有正尺寸。上层可定义而下层不可定义这两项同时成立才构成见证。",
+  "source_digest": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
+  "target_id": "proposition"
+}

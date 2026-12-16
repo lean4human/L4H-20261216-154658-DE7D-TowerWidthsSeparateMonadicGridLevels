@@ -1,0 +1,101 @@
+{
+  "clauses": [
+    {
+      "excerpt": "positive integer",
+      "id": "level",
+      "lean_fragment": "Sentence37448 1 true (k+1) 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "function",
+      "id": "function",
+      "lean_fragment": "∃ f : ℕ → ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fixed height tower of exponentials",
+      "id": "growth",
+      "lean_fragment": "tower37448 (k+1) (h / C) ≤ f h",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "rectangular grids",
+      "id": "size",
+      "lean_fragment": "↔ w = f h",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cannot be defined",
+      "id": "lower",
+      "lean_fragment": "¬ ∃ q : Sentence37448 1 true k 0, defines37448 q f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+  "reading": {
+    "en": {
+      "contribution": "An exact width at each height separates successive levels.",
+      "credit": "The Garden describes the construction of Matz, Schweikardt and Thomas. Matz also summarizes the upper and lower estimates on singleton length.",
+      "motivation": "This formulation retains the growth condition and the unique allowed width. Strictness alone does not specify the shape of a witness.",
+      "statement": "For every $j\\ge 1$ there is a positive integer function $f$ of $j$-fold exponential growth such that the grids of dimensions $h\\times f(h)$ are definable in $\\Sigma_j$ but not in $\\Sigma_{j-1}$.",
+      "title": "Tower widths separating the monadic hierarchy"
+    },
+    "zh": {
+      "contribution": "每个高度只允许一种宽度的语言就能分离相邻两层。",
+      "credit": "题库介绍了 Matz、Schweikardt 和 Thomas 的构造。Matz 也总结了各高度下单元素语言的词长上下界。",
+      "motivation": "保留增长条件和每个高度的唯一宽度，才能体现原构造对图样形状的要求。",
+      "statement": "对每个 $j\\ge 1$，存在按 $j$ 重指数增长的正整数值函数 $f$，使所有尺寸为 $h\\times f(h)$ 的网格组成的语言可由 $\\Sigma_j$ 定义，却不可由 $\\Sigma_{j-1}$ 定义。",
+      "title": "分离网格量词层次的指数塔宽度"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-154658-DE7D-TowerWidthsSeparateMonadicGridLevels",
+  "review_scope": {
+    "boundary_cases": "The Lean index k is j minus one. The first lower level is FO. The value at zero is irrelevant and a growth threshold can be increased to one.",
+    "correspondence": {
+      "conclusion": "There is one function and one upper sentence recognizing exactly its dimensions at all positive heights and widths, with no lower definition.",
+      "correspondence": "The unique picture on any given grid uses letter zero. Testing this picture at every size is exhaustive. The bound is eventual, while the defining equivalence holds at every size. Swapping the names of the two axes exchanges horizontal and vertical successors.",
+      "definitions": "A cell is a pair of finite indices. Two directed unit steps give the signature, together with letter predicates and equality. The first-order matrix uses negation, conjunction and existential cell binding. These give disjunction and universal binding by duality. Each outer block binds a finite tuple of unary predicates. Its Boolean index records the quantifier and flips after each block. Empty blocks allow padding. No free variables remain. A singleton alphabet removes label dependence. The tower starts with the identity and adds an exponential per step.",
+      "hypotheses": "Take nonempty one-letter grids with horizontal and vertical successors. Put $T_0(x)=x$ and $T_{i+1}(x)=2^{T_i(x)}$. For a fixed integer $C\\ge 1$ and all sufficiently large $h$, require $T_j(\\lfloor h/C\\rfloor)\\le f(h)\\le T_j(Ch)$.",
+      "reviewer": "site-review-9s6gdJprx-nDIAM-P67HDZt1jdZD7gKUm827XOeg0lU",
+      "scope": "The source does not normalize the base or constants. The displayed bounds use the usual fixed-height iterated exponential with linear rescaling of the input. The tower height is the level, as in the singleton-length estimates. No exact recurrence for f is imposed.",
+      "source_statement": "For every $j\\ge 1$ there is a positive integer function $f$ of $j$-fold exponential growth such that the grids of dimensions $h\\times f(h)$ are definable in $\\Sigma_j$ but not in $\\Sigma_{j-1}$."
+    },
+    "dependencies": "Mathlib finite indices, indexed inductive syntax and structural recursion. Predicate assignments range over all subsets.",
+    "domains": "Take nonempty one-letter grids with horizontal and vertical successors. Put $T_0(x)=x$ and $T_{i+1}(x)=2^{T_i(x)}$. For a fixed integer $C\\ge 1$ and all sufficiently large $h$, require $T_j(\\lfloor h/C\\rfloor)\\le f(h)\\le T_j(Ch)$.",
+    "nonvacuity": "Two raised to the height gives an example of the required growth for j=1. Each positive height admits exactly one width for any admissible f.",
+    "preparer": "site-publication-65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+    "reviewer": "site-review-9s6gdJprx-nDIAM-P67HDZt1jdZD7gKUm827XOeg0lU",
+    "source_sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
+    "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oliver Matz",
+      "Nicole Schweikardt",
+      "Wolfgang Thomas"
+    ],
+    "locator": "Open Problem Garden, node 37448, Discussion, tower witnesses",
+    "path": "README.md",
+    "prior_credit": "The Garden describes the construction of Matz, Schweikardt and Thomas. Matz also summarizes the upper and lower estimates on singleton length.",
+    "revision": "65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+    "sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a"
+  },
+  "source_digest": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
+  "sources": {
+    "README.md": {
+      "sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fin.Basic\nimport Mathlib.Data.List.Basic\n\nabbrev Cell37448 (h w : ℕ) := Fin h × Fin w\nabbrev Image37448 (h w a : ℕ) := Cell37448 h w → Fin a\nabbrev Shape37448 := ℕ → ℕ → Prop\n\n-- The two indices count the available set variables and cell variables.\ninductive Matrix37448 (a sets : ℕ) : ℕ → Type\n  | same {r} (i j : Fin r) : Matrix37448 a sets r\n  | right {r} (i j : Fin r) : Matrix37448 a sets r\n  | down {r} (i j : Fin r) : Matrix37448 a sets r\n  | ink {r} (i : Fin r) (letter : Fin a) : Matrix37448 a sets r\n  | marked {r} (i : Fin r) (predicate : Fin sets) : Matrix37448 a sets r\n  | neg {r} (p : Matrix37448 a sets r) : Matrix37448 a sets r\n  | conj {r} (p q : Matrix37448 a sets r) : Matrix37448 a sets r\n  | someCell {r} (p : Matrix37448 a sets (r+1)) : Matrix37448 a sets r\n\ndef interpret37448 {h w a sets : ℕ} (P : Image37448 h w a) (U : Fin sets → Set (Cell37448 h w)) :\n    {r : ℕ} → Matrix37448 a sets r → (Fin r → Cell37448 h w) → Prop\n  | _, .same i j, e => e i = e j\n  | _, .right i j, e => (e i).1 = (e j).1 ∧ (e i).2.val + 1 = (e j).2.val\n  | _, .down i j, e => (e i).2 = (e j).2 ∧ (e i).1.val + 1 = (e j).1.val\n  | _, .ink i c, e => P (e i) = c\n  | _, .marked i s, e => e i ∈ U s\n  | _, .neg p, e => ¬ interpret37448 P U p e\n  | _, .conj p q, e => interpret37448 P U p e ∧ interpret37448 P U q e\n  | _, .someCell p, e => ∃ x, interpret37448 P U p (Fin.cases x e)\n\n-- A prefix is a sequence of alternating monadic blocks. Block lengths can be zero.\ninductive Sentence37448 (a : ℕ) : Bool → ℕ → ℕ → Type\n  | body {b s} (p : Matrix37448 a s 0) : Sentence37448 a b 0 s\n  | block {b k s} (n : ℕ) (p : Sentence37448 a (!b) k (n+s)) : Sentence37448 a b (k+1) s\n\ndef holds37448 {h w a : ℕ} (P : Image37448 h w a) :\n    {b : Bool} → {k s : ℕ} → Sentence37448 a b k s → (Fin s → Set (Cell37448 h w)) → Prop\n  | _, _, _, .body p, U => interpret37448 P U p Fin.elim0\n  | b, _, _, .block n p, U =>\n      let test := fun V : Fin n → Set (Cell37448 h w) => holds37448 P p (Fin.addCases V U)\n      if b then ∃ V, test V else ∀ V, test V\n\ndef tower37448 : ℕ → ℕ → ℕ\n  | 0, x => x\n  | j+1, x => 2 ^ tower37448 j x\n\ndef defines37448 {j : ℕ} (p : Sentence37448 1 true j 0) (f : ℕ → ℕ) : Prop :=\n  ∀ h w : ℕ, 0 < h → 0 < w →\n    (holds37448 (h := h) (w := w) (fun _ => 0) p Fin.elim0 ↔ w = f h)\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, ∃ f : ℕ → ℕ, (∀ h, 0 < h → 0 < f h) ∧\n    (∃ C N : ℕ, 0 < C ∧ ∀ h, N ≤ h →\n      tower37448 (k+1) (h / C) ≤ f h ∧ f h ≤ tower37448 (k+1) (C * h)) ∧\n    (∃ p : Sentence37448 1 true (k+1) 0, defines37448 p f) ∧\n    ¬ ∃ q : Sentence37448 1 true k 0, defines37448 q f",
+    "state": "preparing",
+    "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac"
+  },
+  "target_id": "proposition"
+}
