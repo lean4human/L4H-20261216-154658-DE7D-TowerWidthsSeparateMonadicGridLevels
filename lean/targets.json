@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac",
-      "source": {
-        "revision": "65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
-        "path": "README.md",
-        "sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
-        "authors": [
-          "Oliver Matz",
-          "Nicole Schweikardt",
-          "Wolfgang Thomas"
-        ],
-        "locator": "Open Problem Garden, node 37448, Discussion, tower witnesses",
-        "prior_credit": "The Garden describes the construction of Matz, Schweikardt and Thomas. Matz also summarizes the upper and lower estimates on singleton length."
-      },
       "reading": {
         "en": {
           "statement": "For every $j\\ge 1$ there is a positive integer function $f$ of $j$-fold exponential growth such that the grids of dimensions $h\\times f(h)$ are definable in $\\Sigma_j$ but not in $\\Sigma_{j-1}$.",
@@ -37,7 +23,45 @@
           "title": "分离网格量词层次的指数塔宽度",
           "value": "每个高度只允许一种宽度的语言就能分离相邻两层。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The Lean index k is j minus one. The first lower level is FO. The value at zero is irrelevant and a growth threshold can be increased to one.",
+        "correspondence": {
+          "conclusion": "There is one function and one upper sentence recognizing exactly its dimensions at all positive heights and widths, with no lower definition.",
+          "correspondence": "The unique picture on any given grid uses letter zero. Testing this picture at every size is exhaustive. The bound is eventual, while the defining equivalence holds at every size. Swapping the names of the two axes exchanges horizontal and vertical successors.",
+          "definitions": "A cell is a pair of finite indices. Two directed unit steps give the signature, together with letter predicates and equality. The first-order matrix uses negation, conjunction and existential cell binding. These give disjunction and universal binding by duality. Each outer block binds a finite tuple of unary predicates. Its Boolean index records the quantifier and flips after each block. Empty blocks allow padding. No free variables remain. A singleton alphabet removes label dependence. The tower starts with the identity and adds an exponential per step.",
+          "hypotheses": "Take nonempty one-letter grids with horizontal and vertical successors. Put $T_0(x)=x$ and $T_{i+1}(x)=2^{T_i(x)}$. For a fixed integer $C\\ge 1$ and all sufficiently large $h$, require $T_j(\\lfloor h/C\\rfloor)\\le f(h)\\le T_j(Ch)$.",
+          "reviewer": "site-review-9s6gdJprx-nDIAM-P67HDZt1jdZD7gKUm827XOeg0lU",
+          "scope": "The source does not normalize the base or constants. The displayed bounds use the usual fixed-height iterated exponential with linear rescaling of the input. The tower height is the level, as in the singleton-length estimates. No exact recurrence for f is imposed.",
+          "source_statement": "For every $j\\ge 1$ there is a positive integer function $f$ of $j$-fold exponential growth such that the grids of dimensions $h\\times f(h)$ are definable in $\\Sigma_j$ but not in $\\Sigma_{j-1}$."
+        },
+        "dependencies": "Mathlib finite indices, indexed inductive syntax and structural recursion. Predicate assignments range over all subsets.",
+        "domains": "Take nonempty one-letter grids with horizontal and vertical successors. Put $T_0(x)=x$ and $T_{i+1}(x)=2^{T_i(x)}$. For a fixed integer $C\\ge 1$ and all sufficiently large $h$, require $T_j(\\lfloor h/C\\rfloor)\\le f(h)\\le T_j(Ch)$.",
+        "evidence": {
+          "audit_sha256": "b802c0941ec6370515a446627172f943de74254b7c9850a18c0796a352d74aac",
+          "owner_pull_request": 1,
+          "proposal_sha256": "51470772133d3440548cc54f2d6ffcd9deefe4a594255891c13b4507f0ab2b3d"
+        },
+        "nonvacuity": "Two raised to the height gives an example of the required growth for j=1. Each positive height admits exactly one width for any admissible f.",
+        "preparer": "site-publication-65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+        "reviewer": "site-review-9s6gdJprx-nDIAM-P67HDZt1jdZD7gKUm827XOeg0lU",
+        "source_sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
+        "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac"
+      },
+      "source": {
+        "authors": [
+          "Oliver Matz",
+          "Nicole Schweikardt",
+          "Wolfgang Thomas"
+        ],
+        "locator": "Open Problem Garden, node 37448, Discussion, tower witnesses",
+        "path": "README.md",
+        "prior_credit": "The Garden describes the construction of Matz, Schweikardt and Thomas. Matz also summarizes the upper and lower estimates on singleton length.",
+        "revision": "65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+        "sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a"
+      },
+      "state": "ready",
+      "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac"
     }
   }
 }
