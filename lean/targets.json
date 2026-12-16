@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-154658-DE7D-TowerWidthsSeparateMonadicGridLevels",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "288be772528f908127ee9d6e466cbfdbe5ea9cf89d0f1fcffbf59c0149629cac",
+      "source": {
+        "revision": "65d2a4e6d9523e0552aff54e8fafb7640c70d4b2",
+        "path": "README.md",
+        "sha256": "15087f39f5421a057a994c75996acaa8d82e521b985c89b6a04bf5d5810eb44a",
+        "authors": [
+          "Oliver Matz",
+          "Nicole Schweikardt",
+          "Wolfgang Thomas"
+        ],
+        "locator": "Open Problem Garden, node 37448, Discussion, tower witnesses",
+        "prior_credit": "The Garden describes the construction of Matz, Schweikardt and Thomas. Matz also summarizes the upper and lower estimates on singleton length."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $j\\ge 1$ there is a positive integer function $f$ of $j$-fold exponential growth such that the grids of dimensions $h\\times f(h)$ are definable in $\\Sigma_j$ but not in $\\Sigma_{j-1}$.",
+          "title": "Tower widths separating the monadic hierarchy",
+          "value": "An exact width at each height separates successive levels."
+        },
+        "zh": {
+          "statement": "对每个 $j\\ge 1$，存在按 $j$ 重指数增长的正整数值函数 $f$，使所有尺寸为 $h\\times f(h)$ 的网格组成的语言可由 $\\Sigma_j$ 定义，却不可由 $\\Sigma_{j-1}$ 定义。",
+          "title": "分离网格量词层次的指数塔宽度",
+          "value": "每个高度只允许一种宽度的语言就能分离相邻两层。"
+        }
+      }
+    }
+  }
 }
